@@ -1,0 +1,177 @@
+#include <iostream>
+using namespace std;
+
+// //problem1
+//
+// int power (int x, int y) {
+//     if (y == 0)
+//         return 1;
+//     return x * power (x, y - 1);
+// }
+//
+// int main() {
+//     int x, y;
+//     cout << "Please, enter the values for base and exponent: ";
+//     cin >> x >> y;
+//
+//     cout << "The result is " << power (x, y) << endl;
+//     return 0;
+// }
+//problem2
+
+// int reverseNumber(int number, int rev = 0 ) {
+//     if (number == 0) return rev;
+//     return reverseNumber(number / 10, rev * 10 + number % 10);
+// }
+//
+// int main() {
+//     int number;
+//     cout << "Please, enter a number ";
+//     cin >> number;
+//
+//     cout << "The reversed number is " << reverseNumber(number) << endl;
+//     return 0;
+// }
+
+//problem3
+// using namespace std;
+//
+// int reverseNumber(int n, int rev = 0) {
+//     if (n == 0)
+//         return rev;
+//     return reverseNumber(n / 10, rev * 10 + n % 10);
+// }
+//
+// bool isPalindrome(int n) {
+//     return n == reverseNumber(n);
+// }
+//
+// int main() {
+//     int n;
+//     cout << "Please, enter a number: ";
+//     cin >> n;
+//
+//     cout << (isPalindrome(n) ? "true" : "false");
+//     return 0;
+// }
+
+//problem4
+// bool isPrime(int n, int i = 2) {
+//     if (n <= 2)
+//         return (n == 2);
+//     if (n % i == 0)
+//         return false;
+//     if (i * i > n)
+//         return true;
+//     return isPrime(n, i + 1);
+// }
+//
+// int main() {
+//     int n;
+//     cout << "Please, enter a number: ";
+//     cin >> n;
+//
+//     cout << (isPrime(n) ? "true" : "false");
+//     return 0;
+// }
+//problem5
+//  int countEvenDigits(int n) {
+//      if (n == 0) return 0;
+//      int digit = n % 10;
+//      if (digit % 2 == 0) return 1 + countEvenDigits(n / 10);
+//      else return + countEvenDigits(n / 10);
+//  }
+//
+// int main() {
+//      int n;
+//      cout << "Enter a number: ";
+//      cin >> n;
+//
+//      cout << "The number of even digits is " << countEvenDigits(n) << endl;
+//      return 0;
+//  }
+//problem6
+//  int productOfDigits(int n) {
+//      if (n == 0) return 1;
+//      else return (n % 10) * productOfDigits(n/10);
+//  }
+//
+// int main() {
+//      int n;
+//      cout << "Enter a number: ";
+//      cin >> n;
+//
+//      cout << productOfDigits(n);
+//      return 0;
+//  }
+
+//problem7
+// bool isPowerOfTwo(int n) {
+//     if (n == 1) return true;
+//     if (n == 0 and n % 2 != 0) return false;
+//     return isPowerOfTwo(n / 2);
+// }
+//
+// int main() {
+//     int n;
+//     cout << "Enter a number: ";
+//     cin >> n;
+//
+//     cout << (isPowerOfTwo(n) ? "true" : "false");
+//     return 0;
+// }
+
+//problem8
+// bool isStrictlyIncreasing(int n) {
+//     if (n < 10) return true;
+//     int last = n % 10;
+//     int secondLast = (n / 10) % 10;
+//     if (secondLast >= last) return false;
+//     return isStrictlyIncreasing(n / 10);
+// }
+//
+// int main() {
+//     int n;
+//     cout << "Enter a number: ";
+//     cin >> n;
+//
+//     cout << (isStrictlyIncreasing(n) ? "false" : "true") << endl;
+//     return 0;
+// }
+
+//problem9
+// int countZeros(int n) {
+//     if(n==0) return 0;
+//     int digit = n%10;
+//     return (digit == 0 ? 1 : 0) + countZeros(n/10);
+// }
+//
+// int main() {
+//     int n;
+//     cout<<"Enter a number: ";
+//     cin>>n;
+//
+//     cout<<countZeros(n)<<endl;
+//     return 0;
+// }
+
+//problem10
+// int power(int x, int y) {
+//     if (y == 0)
+//         return 1;  // Base case
+//     if (y % 2 == 0) {
+//         int half = power(x, y / 2);
+//         return half * half;  // Even exponent
+//     } else {
+//         return x * power(x, y - 1);  // Odd exponent
+//     }
+// }
+//
+// int main() {
+//     int x, y;
+//     cout << "Enter base and exponent: ";
+//     cin >> x >> y;
+//
+//     cout << "Result: " << power(x, y) << endl;
+//     return 0;
+// }
